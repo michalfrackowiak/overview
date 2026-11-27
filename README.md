@@ -1,3 +1,48 @@
-# overview
+# Michał Frąckowiak
 
-An overview repository.
+## AI Engineering & Cloud Architecture
+
+Portfolio of recent work for **Principal AI Engineer** and **Cloud Architect** roles. These projects explore practical AI product engineering, cloud-ready system design, and rigorous validation—from working application prototypes to architecture concepts and controlled model comparisons.
+
+## Selected projects
+
+### Hotel Aurora — AI Reception Alpha
+
+[Repository](https://github.com/michalfrackowiak/hotel-ai-alpha)
+
+A bilingual Polish/English hotel-reception prototype supporting chat, voice, and direct web bookings. It combines real availability and pricing with a booking lifecycle, guest self-service, email/SMS confirmations, calendar integrations, and an operations dashboard. The provider-agnostic AI layer supports OpenAI, Anthropic, Ollama, and an offline demo policy; the project also includes a Docker-based deployment path and append-only booking audit history.
+
+**Status:** working alpha/demo, not a production property-management system.
+
+### AI chatbot — controlled model comparison
+
+[Forked project](https://github.com/michalfrackowiak/ai-chatbot) · [Initial test-harness attempt (PR #7)](https://github.com/michalfrackowiak/ai-chatbot/pull/7) · [Completed comparison (PR #8)](https://github.com/michalfrackowiak/ai-chatbot/pull/8) · [Full testing report](https://github.com/michalfrackowiak/ai-chatbot/blob/test-results-v2-hy4/TESTING_REPORT.md)
+
+A comparative engineering study of six AI-generated implementations of the same income-and-expense feature, produced with the same prompt and different models. The test harness exercised unit behavior and browser workflows against isolated PostgreSQL databases, covering ledger operations, assistant interaction, sample data, HTML/PDF reports, cost estimation, and AI-spend controls.
+
+The recorded run reports **75 checks: 62 passed, 9 failed, and 4 skipped**, with 43 screenshots. Three implementations passed every applicable check; the top result, GPT 6.2 Sol, passed **13/13**. The report documents both strengths and failure modes, including a failed natural-language parser/build issue in one candidate and a report-export failure in another. PR #7 records the first comparison-harness attempt; PR #8 contains the completed report.
+
+### GitHub-Tool
+
+[Repository](https://github.com/michalfrackowiak/github-tool)
+
+A Python tool for discovering GitHub repositories and analyzing popularity trends. It combines GitHub API search, resumable crawling, a local SQLite/FTS index, star-growth analysis, README-based extraction, and a FastAPI web interface with CSV/Markdown exports. The design includes API backoff and caching, offline operation, and explicit handling of data-quality limitations.
+
+### VoiceLoop — human-in-the-loop improvement for voice agents
+
+[Repository](https://github.com/michalfrackowiak/voiceloop)
+
+An architecture concept for improving voice agents through reviewed call examples: capture turns outside the live call path, triage likely failures, route them to human review, build versioned datasets, retrain speech and parsing models, and gate releases with held-out evaluations and staged rollout. The design also addresses consent, PII handling, lineage, and rollback.
+
+**Status:** design phase; implementation has not started.
+
+## Engineering themes
+
+- AI product design with explicit provider boundaries and deterministic test paths
+- Evaluation harnesses that compare model-generated code against shared functional requirements
+- Cloud-aware architecture, operational visibility, and controlled rollout
+- Reliable software practices: isolated test data, automated browser checks, auditability, and clear limitations
+
+---
+
+For source details, implementation status, and evidence, follow the project links above.

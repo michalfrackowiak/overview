@@ -14,13 +14,13 @@ A bilingual Polish/English hotel-reception prototype supporting chat, voice, and
 
 **Status:** working alpha/demo, not a production property-management system.
 
-### AI chatbot — controlled model comparison
+### AI chatbot — cross-model software engineering research
 
-[Forked project](https://github.com/michalfrackowiak/ai-chatbot) · [Initial test-harness attempt (PR #7)](https://github.com/michalfrackowiak/ai-chatbot/pull/7) · [Completed comparison (PR #8)](https://github.com/michalfrackowiak/ai-chatbot/pull/8) · [Full testing report](https://github.com/michalfrackowiak/ai-chatbot/blob/test-results-v2-hy4/TESTING_REPORT.md)
+[Forked repository](https://github.com/michalfrackowiak/ai-chatbot) · [Feature and test PRs](https://github.com/michalfrackowiak/ai-chatbot/pulls) · [Initial comparison attempt (PR #7)](https://github.com/michalfrackowiak/ai-chatbot/pull/7) · [Completed multi-test run (PR #8)](https://github.com/michalfrackowiak/ai-chatbot/pull/8) · [Testing report](https://github.com/michalfrackowiak/ai-chatbot/blob/test-results-v2-hy4/TESTING_REPORT.md)
 
-A comparative engineering study of six AI-generated implementations of the same income-and-expense feature, produced with the same prompt and different models. The test harness exercised unit behavior and browser workflows against isolated PostgreSQL databases, covering ledger operations, assistant interaction, sample data, HTML/PDF reports, cost estimation, and AI-spend controls.
+A controlled research project covering eight numbered pull requests: six feature branches implement the same income-and-expense requirement with different AI models, while PR #7 and PR #8 represent separate test/comparison attempts. GitHub records PR #7 as the earlier comparison-harness attempt (`test-results`); PR #8 is the successful cross-branch test run (`test-results-v2-hy4`) that recorded complete evidence and screenshots.
 
-The recorded run reports **75 checks: 62 passed, 9 failed, and 4 skipped**, with 43 screenshots. Three implementations passed every applicable check; the top result, GPT 6.2 Sol, passed **13/13**. The report documents both strengths and failure modes, including a failed natural-language parser/build issue in one candidate and a report-export failure in another. PR #7 records the first comparison-harness attempt; PR #8 contains the completed report.
+The final testing report ran the same unit and browser suites across isolated PostgreSQL databases and all six candidate implementations. It records **75 checks: 62 passed, 9 failed, and 4 skipped**, with 43 screenshots. GPT 6.2 Sol, GPT 6.2 Astra, and Copilot Fusion GPT 6 Luna passed every applicable check; the report also identifies weaker parser, build, authentication, and report-export behavior without presenting the result as a production benchmark.
 
 ### GitHub-Tool
 

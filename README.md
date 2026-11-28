@@ -36,6 +36,18 @@ A curated fork of a large open-source collection of AI agents, agent skills, and
 
 Examples in the catalog include agent teams for research and analysis, MCP-connected GitHub and Notion agents, voice and document-grounded assistants, and interactive generative interfaces. The upstream README lists compatibility examples across Claude, Gemini, GPT, DeepSeek, Llama, and Qwen model families.
 
+### OpenLine — programmable voice infrastructure
+
+[Forked repository](https://github.com/michalfrackowiak/openline) · [Project documentation](https://manohar-k-reddy.github.io/openline/)
+
+A fork-based exploration of self-hosted voice infrastructure that connects an Android phone and SIM to software and AI voice agents. The project exposes call-control operations through a REST API, streams two-way call audio over WebSockets, and delivers signed event webhooks; its documented architecture pairs a Node.js/TypeScript server with an Android client and SQLite. This showcases the integration boundary between carrier telephony and an agent application, rather than a cloud-only voice simulation.
+
+### Voice Agent Mobile — offline-first Android receptionist
+
+[Repository](https://github.com/michalfrackowiak/voice-agent-mobile)
+
+A Kotlin Android prototype that answers calls on-device and runs a deterministic Polish/English hotel-booking dialogue without a cloud LLM or required backend. It combines local Vosk speech recognition, call-audio routing, explicit spoken booking confirmation, Room persistence, a staff dashboard, CSV export, encrypted backups, and recovery diagnostics. The repository README reports 382/382 JVM tests passing and zero lint errors; real-device call audio, speech accuracy, and recovery remain manual verification items, and no release APK has been published.
+
 ### VoiceLoop — human-in-the-loop improvement for voice agents
 
 [Repository](https://github.com/michalfrackowiak/voiceloop)
@@ -46,11 +58,11 @@ An architecture concept for improving voice agents through reviewed call example
 
 ## Tools and technologies
 
-Evidence across these projects includes **Python**, **Django**, **FastAPI**, **Node.js**, **Next.js**, and **TypeScript**; **PostgreSQL** and **SQLite/FTS**; and **Docker** for containerized local deployment. AI and application integrations include **OpenAI**, **Anthropic**, and **Ollama**, plus GitHub REST/GraphQL APIs, browser automation with **Playwright**, and calendar, email, and SMS provider integrations. Tool choices are project-specific, not a claim that every technology is used in every application.
+Evidence across these projects includes **Python**, **Django**, **FastAPI**, **Node.js**, **Next.js**, **TypeScript**, **Kotlin**, and **Android**; **PostgreSQL**, **SQLite/FTS**, and Android **Room** persistence; and **Docker** for containerized local deployment. AI and application integrations include **OpenAI**, **Anthropic**, **Ollama**, and **Vosk**, plus REST APIs, WebSockets, webhooks, GitHub REST/GraphQL APIs, browser automation with **Playwright**, and calendar, email, and SMS provider integrations. Tool choices are project-specific, not a claim that every technology is used in every application.
 
 ## Working across AI applications
 
-The portfolio spans different product shapes rather than a single chatbot: a transactional hotel assistant, a reusable multi-application catalog, a GitHub discovery and analytics tool, an AI coding comparison harness, and a proposed human-reviewed voice-agent improvement loop. Across these, the common engineering concerns are model/provider boundaries, tool and data integrations, application-specific evaluation, operational workflows, and clearly stated lifecycle and production status.
+The portfolio spans different product shapes rather than a single chatbot: transactional hotel booking, local/offline Android voice automation, a SIM-backed programmable telephony API, a multi-application AI catalog, GitHub discovery and analytics, an AI coding comparison harness, and a proposed human-reviewed voice-agent improvement loop. Together they explore cloud-hosted and edge execution, model-backed and deterministic workflows, external tools and data integrations, application-specific evaluation, operational recovery, and explicit trust, privacy, and lifecycle boundaries.
 
 ## Engineering themes
 

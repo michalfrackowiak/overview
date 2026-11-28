@@ -28,6 +28,14 @@ The final testing report ran the same unit and browser suites across isolated Po
 
 A Python tool for discovering GitHub repositories and analyzing popularity trends. It combines GitHub API search, resumable crawling, a local SQLite/FTS index, star-growth analysis, README-based extraction, and a FastAPI web interface with CSV/Markdown exports. The design includes API backoff and caching, offline operation, and explicit handling of data-quality limitations.
 
+### Gemini API — function-calling and multimodal app examples
+
+[Function-calling examples](https://github.com/michalfrackowiak/gemini-api-tool-and-function-calling-2031422) · [Travel Companion full-stack sample](https://github.com/michalfrackowiak/developing-a-fullstack-app-with-the-gemini-api-4022609)
+
+Two course-based repositories exploring practical Gemini API integration. The Python examples cover function declaration and execution, single- and multi-turn tool calls, parallel/compositional calls, code execution, Google Search grounding, and URL context. The separate Travel Companion sample pairs a static web frontend with a FastAPI backend for Gemini text and image-based destination suggestions, plus a function-calling weather-description endpoint.
+
+These are learning implementations rather than claims of original production products: Travel Companion uses generated demonstration weather data and does not include an automated test suite.
+
 ### Awesome LLM Apps — multi-application AI patterns
 
 [Forked repository](https://github.com/michalfrackowiak/awesome-llm-apps)
@@ -58,11 +66,11 @@ An architecture concept for improving voice agents through reviewed call example
 
 ## Tools and technologies
 
-Evidence across these projects includes **Python**, **Django**, **FastAPI**, **Node.js**, **Next.js**, **TypeScript**, **Kotlin**, and **Android**; **PostgreSQL**, **SQLite/FTS**, and Android **Room** persistence; and **Docker** for containerized local deployment. AI and application integrations include **OpenAI**, **Anthropic**, **Ollama**, and **Vosk**, plus REST APIs, WebSockets, webhooks, GitHub REST/GraphQL APIs, browser automation with **Playwright**, and calendar, email, and SMS provider integrations. Tool choices are project-specific, not a claim that every technology is used in every application.
+Evidence across these projects includes **Python**, **Django**, **FastAPI**, **Node.js**, **Next.js**, **TypeScript**, **Kotlin**, and **Android**; **PostgreSQL**, **SQLite/FTS**, and Android **Room** persistence; and **Docker** for containerized local deployment. AI and application integrations include **OpenAI**, **Anthropic**, **Gemini**, **Ollama**, and **Vosk**, plus REST APIs, WebSockets, webhooks, GitHub REST/GraphQL APIs, browser automation with **Playwright**, and calendar, email, and SMS provider integrations. Tool choices are project-specific, not a claim that every technology is used in every application.
 
 ## Working across AI applications
 
-The portfolio spans different product shapes rather than a single chatbot: transactional hotel booking, local/offline Android voice automation, a SIM-backed programmable telephony API, a multi-application AI catalog, GitHub discovery and analytics, an AI coding comparison harness, and a proposed human-reviewed voice-agent improvement loop. Together they explore cloud-hosted and edge execution, model-backed and deterministic workflows, external tools and data integrations, application-specific evaluation, operational recovery, and explicit trust, privacy, and lifecycle boundaries.
+The portfolio spans different product shapes rather than a single chatbot: transactional hotel booking, local/offline Android voice automation, a SIM-backed programmable telephony API, Gemini function-calling and multimodal web examples, a multi-application AI catalog, GitHub discovery and analytics, an AI coding comparison harness, and a proposed human-reviewed voice-agent improvement loop. Together they explore cloud-hosted and edge execution, model-backed and deterministic workflows, external tools and data integrations, application-specific evaluation, operational recovery, and explicit trust, privacy, and lifecycle boundaries.
 
 ## Engineering themes
 

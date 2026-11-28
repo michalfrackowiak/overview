@@ -28,6 +28,14 @@ The final testing report ran the same unit and browser suites across isolated Po
 
 A Python tool for discovering GitHub repositories and analyzing popularity trends. It combines GitHub API search, resumable crawling, a local SQLite/FTS index, star-growth analysis, README-based extraction, and a FastAPI web interface with CSV/Markdown exports. The design includes API backoff and caching, offline operation, and explicit handling of data-quality limitations.
 
+### Awesome LLM Apps — multi-application AI patterns
+
+[Forked repository](https://github.com/michalfrackowiak/awesome-llm-apps)
+
+A curated fork of a large open-source collection of AI agents, agent skills, and retrieval-augmented generation applications. Its catalog spans starter and advanced apps, single- and multi-agent teams, always-on agents, voice interfaces, MCP integrations, and generative UI. It is useful for exploring how different application patterns and model ecosystems fit different tasks; the fork preserves the upstream project’s examples rather than claiming authorship of every app.
+
+Examples in the catalog include agent teams for research and analysis, MCP-connected GitHub and Notion agents, voice and document-grounded assistants, and interactive generative interfaces. The upstream README lists compatibility examples across Claude, Gemini, GPT, DeepSeek, Llama, and Qwen model families.
+
 ### VoiceLoop — human-in-the-loop improvement for voice agents
 
 [Repository](https://github.com/michalfrackowiak/voiceloop)
@@ -36,9 +44,19 @@ An architecture concept for improving voice agents through reviewed call example
 
 **Status:** design phase; implementation has not started.
 
+## Tools and technologies
+
+Evidence across these projects includes **Python**, **Django**, **FastAPI**, **Node.js**, **Next.js**, and **TypeScript**; **PostgreSQL** and **SQLite/FTS**; and **Docker** for containerized local deployment. AI and application integrations include **OpenAI**, **Anthropic**, and **Ollama**, plus GitHub REST/GraphQL APIs, browser automation with **Playwright**, and calendar, email, and SMS provider integrations. Tool choices are project-specific, not a claim that every technology is used in every application.
+
+## Working across AI applications
+
+The portfolio spans different product shapes rather than a single chatbot: a transactional hotel assistant, a reusable multi-application catalog, a GitHub discovery and analytics tool, an AI coding comparison harness, and a proposed human-reviewed voice-agent improvement loop. Across these, the common engineering concerns are model/provider boundaries, tool and data integrations, application-specific evaluation, operational workflows, and clearly stated lifecycle and production status.
+
 ## Engineering themes
 
 - AI product design with explicit provider boundaries and deterministic test paths
+- Multi-agent, MCP, voice, RAG, and generative-UI application patterns
+- Cross-application integrations spanning APIs, databases, and external services
 - Evaluation harnesses that compare model-generated code against shared functional requirements
 - Cloud-aware architecture, operational visibility, and controlled rollout
 - Reliable software practices: isolated test data, automated browser checks, auditability, and clear limitations

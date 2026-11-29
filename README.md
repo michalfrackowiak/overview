@@ -77,14 +77,4 @@ Six AI models implemented the identical income/expense feature on the same Next.
 | [rollboxgame](rollboxgame.md) | Beginner Roblox obby tutorial with GitHub version control | Roblox Studio / Lua |
 | [my-new-mario2](my-new-mario2.md) | MARIO-2: browser 2D platformer, runtime-synthesized graphics & music | Vanilla JS, HTML5 Canvas, Web Audio API |
 
-## 📁 Placeholders & Workspaces
-
-| Project | Status |
-| --- | --- |
-| [neptunjg](neptunjg.md) | README-only placeholder (`system2034`) |
-| [hotel-agentic-rag](hotel-agentic-rag.md) | README-only placeholder for agentic RAG |
-| [copilot-worktrees](copilot-worktrees.md) | Workspace folder with local copies/worktrees of sibling repositories |
-
----
-
 *Collection snapshot: 28 project READMEs + this summary + [`PROJECTS_OVERVIEW.md`](PROJECTS_OVERVIEW.md) + [`ai-chatbot-research.md`](ai-chatbot-research.md).*

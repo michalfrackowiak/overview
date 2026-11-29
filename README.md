@@ -1,86 +1,90 @@
-# Michał Frąckowiak
+# Repository Overview — Projects Collection
 
-## AI Engineering & Cloud Architecture
-
-Portfolio of recent work for **Principal AI Engineer** and **Cloud Architect** roles. These projects explore practical AI product engineering, cloud-ready system design, and rigorous validation—from working application prototypes to architecture concepts and controlled model comparisons.
-
-## Selected projects
-
-### Hotel Aurora — AI Reception Alpha
-
-[Repository](https://github.com/michalfrackowiak/hotel-ai-alpha)
-
-A bilingual Polish/English hotel-reception prototype supporting chat, voice, and direct web bookings. It combines real availability and pricing with a booking lifecycle, guest self-service, email/SMS confirmations, calendar integrations, and an operations dashboard. The provider-agnostic AI layer supports OpenAI, Anthropic, Ollama, and an offline demo policy; the project also includes a Docker-based deployment path and append-only booking audit history.
-
-**Status:** working alpha/demo, not a production property-management system.
-
-### AI chatbot — cross-model software engineering research
-
-[Forked repository](https://github.com/michalfrackowiak/ai-chatbot) · [Feature and test PRs](https://github.com/michalfrackowiak/ai-chatbot/pulls) · [Initial comparison attempt (PR #7)](https://github.com/michalfrackowiak/ai-chatbot/pull/7) · [Completed multi-test run (PR #8)](https://github.com/michalfrackowiak/ai-chatbot/pull/8) · [Testing report](https://github.com/michalfrackowiak/ai-chatbot/blob/test-results-v2-hy4/TESTING_REPORT.md)
-
-A controlled research project covering eight numbered pull requests: six feature branches implement the same income-and-expense requirement with different AI models, while PR #7 and PR #8 represent separate test/comparison attempts. GitHub records PR #7 as the earlier comparison-harness attempt (`test-results`); PR #8 is the successful cross-branch test run (`test-results-v2-hy4`) that recorded complete evidence and screenshots.
-
-The final testing report ran the same unit and browser suites across isolated PostgreSQL databases and all six candidate implementations. It records **75 checks: 62 passed, 9 failed, and 4 skipped**, with 43 screenshots. GPT 6.2 Sol, GPT 6.2 Astra, and Copilot Fusion GPT 6 Luna passed every applicable check; the report also identifies weaker parser, build, authentication, and report-export behavior without presenting the result as a production benchmark.
-
-### GitHub-Tool
-
-[Repository](https://github.com/michalfrackowiak/github-tool)
-
-A Python tool for discovering GitHub repositories and analyzing popularity trends. It combines GitHub API search, resumable crawling, a local SQLite/FTS index, star-growth analysis, README-based extraction, and a FastAPI web interface with CSV/Markdown exports. The design includes API backoff and caching, offline operation, and explicit handling of data-quality limitations.
-
-### Gemini API — function-calling and multimodal app examples
-
-[Function-calling examples](https://github.com/michalfrackowiak/gemini-api-tool-and-function-calling-2031422) · [Travel Companion full-stack sample](https://github.com/michalfrackowiak/developing-a-fullstack-app-with-the-gemini-api-4022609)
-
-Two course-based repositories exploring practical Gemini API integration. The Python examples cover function declaration and execution, single- and multi-turn tool calls, parallel/compositional calls, code execution, Google Search grounding, and URL context. The separate Travel Companion sample pairs a static web frontend with a FastAPI backend for Gemini text and image-based destination suggestions, plus a function-calling weather-description endpoint.
-
-These are learning implementations rather than claims of original production products: Travel Companion uses generated demonstration weather data and does not include an automated test suite.
-
-### Awesome LLM Apps — multi-application AI patterns
-
-[Forked repository](https://github.com/michalfrackowiak/awesome-llm-apps)
-
-A curated fork of a large open-source collection of AI agents, agent skills, and retrieval-augmented generation applications. Its catalog spans starter and advanced apps, single- and multi-agent teams, always-on agents, voice interfaces, MCP integrations, and generative UI. It is useful for exploring how different application patterns and model ecosystems fit different tasks; the fork preserves the upstream project’s examples rather than claiming authorship of every app.
-
-Examples in the catalog include agent teams for research and analysis, MCP-connected GitHub and Notion agents, voice and document-grounded assistants, and interactive generative interfaces. The upstream README lists compatibility examples across Claude, Gemini, GPT, DeepSeek, Llama, and Qwen model families.
-
-### OpenLine — programmable voice infrastructure
-
-[Forked repository](https://github.com/michalfrackowiak/openline) · [Project documentation](https://manohar-k-reddy.github.io/openline/)
-
-A fork-based exploration of self-hosted voice infrastructure that connects an Android phone and SIM to software and AI voice agents. The project exposes call-control operations through a REST API, streams two-way call audio over WebSockets, and delivers signed event webhooks; its documented architecture pairs a Node.js/TypeScript server with an Android client and SQLite. This showcases the integration boundary between carrier telephony and an agent application, rather than a cloud-only voice simulation.
-
-### Voice Agent Mobile — offline-first Android receptionist
-
-[Repository](https://github.com/michalfrackowiak/voice-agent-mobile)
-
-A Kotlin Android prototype that answers calls on-device and runs a deterministic Polish/English hotel-booking dialogue without a cloud LLM or required backend. It combines local Vosk speech recognition, call-audio routing, explicit spoken booking confirmation, Room persistence, a staff dashboard, CSV export, encrypted backups, and recovery diagnostics. The repository README reports 382/382 JVM tests passing and zero lint errors; real-device call audio, speech accuracy, and recovery remain manual verification items, and no release APK has been published.
-
-### VoiceLoop — human-in-the-loop improvement for voice agents
-
-[Repository](https://github.com/michalfrackowiak/voiceloop)
-
-An architecture concept for improving voice agents through reviewed call examples: capture turns outside the live call path, triage likely failures, route them to human review, build versioned datasets, retrain speech and parsing models, and gate releases with held-out evaluations and staged rollout. The design also addresses consent, PII handling, lineage, and rollback.
-
-**Status:** design phase; implementation has not started.
-
-## Tools and technologies
-
-Evidence across these projects includes **Python**, **Django**, **FastAPI**, **Node.js**, **Next.js**, **TypeScript**, **Kotlin**, and **Android**; **PostgreSQL**, **SQLite/FTS**, and Android **Room** persistence; and **Docker** for containerized local deployment. AI and application integrations include **OpenAI**, **Anthropic**, **Gemini**, **Ollama**, and **Vosk**, plus REST APIs, WebSockets, webhooks, GitHub REST/GraphQL APIs, browser automation with **Playwright**, and calendar, email, and SMS provider integrations. Tool choices are project-specific, not a claim that every technology is used in every application.
-
-## Working across AI applications
-
-The portfolio spans different product shapes rather than a single chatbot: transactional hotel booking, local/offline Android voice automation, a SIM-backed programmable telephony API, Gemini function-calling and multimodal web examples, a multi-application AI catalog, GitHub discovery and analytics, an AI coding comparison harness, and a proposed human-reviewed voice-agent improvement loop. Together they explore cloud-hosted and edge execution, model-backed and deterministic workflows, external tools and data integrations, application-specific evaluation, operational recovery, and explicit trust, privacy, and lifecycle boundaries.
-
-## Engineering themes
-
-- AI product design with explicit provider boundaries and deterministic test paths
-- Multi-agent, MCP, voice, RAG, and generative-UI application patterns
-- Cross-application integrations spanning APIs, databases, and external services
-- Evaluation harnesses that compare model-generated code against shared functional requirements
-- Cloud-aware architecture, operational visibility, and controlled rollout
-- Reliable software practices: isolated test data, automated browser checks, auditability, and clear limitations
+*A curated index of all projects in this collection, with the latest research summary on top. Each project has its full README in this repository as `<project-name>.md`; the complete structured overview lives in [`PROJECTS_OVERVIEW.md`](PROJECTS_OVERVIEW.md) and the full research document in [`ai-chatbot-research.md`](ai-chatbot-research.md).*
 
 ---
 
-For source details, implementation status, and evidence, follow the project links above.
+## 🔬 Latest Research: Cross-Model Code Generation Comparison (2026-11)
+
+> Full report: [`ai-chatbot-research.md`](ai-chatbot-research.md) · Raw data: [`ai-chatbot.md`](ai-chatbot.md)
+
+Six AI models implemented the identical income/expense feature on the same Next.js chat application. A purpose-built comparison harness (PowerShell orchestration → detached worktrees → isolated PostgreSQL database per branch → identical unit + Playwright browser suites, with a **mocked model provider** so failures measure code quality, not model API behavior) recorded **75 checks: 62 passed, 9 failed, 4 skipped**, supported by **43 screenshots**.
+
+| PR | Model | Result |
+| ---: | --- | --- |
+| #4 | **GPT 6.2 Sol** | **PASS — best (13/13 checks, most defensive money model)** |
+| #3 | GPT 6.2 Astra | PASS (12/12) |
+| #1 | Copilot Fusion GPT 6 Luna | PASS (12/12; richest admin cost governance) |
+| #5 | Tencent Hy4 | FAIL (1) — flaky server-action admin sign-in |
+| #2 | Open Code Big Pickle | FAIL (1) — missing `pdfkit` dependency breaks report route |
+| #6 | Nemotron 3.5 Lightning | FAIL (7) — NL parser returns `null`; missing `"use client"` breaks routes |
+
+**Key takeaways**
+- Data-entry, form and API flows are broadly sound across models; the chat composer worked on all six branches.
+- **Report generation is the least consistent surface** (external dependency handling is a recurring failure point).
+- **AI cost governance** (admin AI-spend panel + usage limits) is the strongest differentiator of higher-order planning ability; natural-language transaction parsing is the most discriminating unit check.
+- **Ranking:** GPT 6.2 Sol ≥ GPT 6.2 Astra ≈ Copilot GPT 6 Luna > Tencent Hy4 ≈ Open Code Big Pickle > Nemotron 3.5 Lightning.
+
+**Test-harness stack:** TypeScript/Next.js 15 + React 19 + Drizzle ORM/PostgreSQL (application); PowerShell orchestration, `node:test` via tsx, Playwright 1.65.1 + Chromium, per-branch JSON result recorder and generated reports (harness).
+
+---
+
+## 🏨 AI Hotel Receptionist Systems
+
+| Project | Summary | Stack |
+| --- | --- | --- |
+| [hotel-ai](hotel-ai.md) | Flagship bilingual (EN/PL) reception platform: booking engine, chat + voice pages, staff workflows, handover, integrations | Python, Django 5.2, SQLite, Piper TTS + Vosk ASR, Twilio, Google API, Docker Compose overlays |
+| [hotel-ai-alpha](hotel-ai-alpha.md) | Alpha iteration of the receptionist with Google Calendar OAuth | Python 3.12, Django 5.2 + DRF, Gunicorn, pytest + ruff, Docker |
+| [hotel-ai-claude](hotel-ai-claude.md) | Variant with dual-LLM backend (OpenAI + Anthropic) and telephony | Django 4.2 + DRF, OpenAI/Anthropic SDKs, Twilio, nginx, pytest |
+| [hotel-ai-agent](hotel-ai-agent.md) | Agent-oriented assistant with browser-automation test layer | Node.js ≥ 24, Playwright (E2E + MCP), Django backend, Docker |
+| [hotel-voice-agent](hotel-voice-agent.md) / [openline](openline.md) | Self-hosted voice API: Android SIM as programmable phone line | Node.js ≥ 22 + TypeScript, Express 5, WebSockets, Gemini; Kotlin/Android + Vosk |
+| [Django_HMS](Django_HMS.md) | Classic hotel management: rooms, bookings, REST API, payments, email | Python, Django 3.x + DRF, PostgreSQL, Stripe, SendGrid |
+| [Neptunoff2023](Neptunoff2023.md) | Google Workspace hotel operations + Booking.com automation | Google Apps Script (V8); Node companion: Express + Puppeteer 21, googleapis |
+
+## 🔍 RAG & AI Retrieval
+
+| Project | Summary | Stack |
+| --- | --- | --- |
+| [hotelrag](hotelrag.md) | Production-shaped hotel RAG pipeline with migrations, evals and ADRs | Python 3.11, FastAPI, SQLAlchemy + Alembic, PostgreSQL, LangChain + Ollama, FAISS, Streamlit |
+| [hotel-rag](hotel-rag.md) | Earlier prototype of the same concept | Python, FastAPI, LangChain, FAISS, Streamlit |
+
+## 💬 Web Applications
+
+| Project | Summary | Stack |
+| --- | --- | --- |
+| [ai-chatbot](ai-chatbot.md) | Next.js chat app with artifacts and usage panels; the research baseline | TypeScript, Next.js 15, React 19, Vercel AI SDK v4 + xAI, Drizzle + Postgres |
+| [orchid-fire-trail-ember](orchid-fire-trail-ember.md) | Full-stack app-builder workspace with embedded DB and auth | TanStack Start (React 19), Vite 8, Nitro, PGlite, better-auth, Zod 4 |
+| [developing-a-fullstack-app…](developing-a-fullstack-app-with-the-gemini-api-4022609.md) | "Travel Companion": Gemini-powered destination + weather suggestions | FastAPI + Gemini 2.5 Flash; vanilla JS/Bootstrap frontend |
+
+## 🛠 Developer & Security Tooling
+
+| Project | Summary | Stack |
+| --- | --- | --- |
+| [artex-global](artex-global.md) | Autonomous penetration-testing system driven by LLM multi-agents | Go 1.26 (pgx, DNS/dnsx, go-mitmproxy, websocket) + Next.js frontend |
+| [github-tool](github-tool.md) | GitHub repository discovery ranked by popularity and recent star growth | Python 3.11+, FastAPI, httpx, PyInstaller, pytest + ruff |
+| [voiceloop](voiceloop.md) | Human-in-the-loop continuous improvement loop for voice agents (reference impl.) | Python 3.11+, FastAPI, Pydantic v2, structlog, hatchling, mypy/ruff |
+| [voice-agent-mobile](voice-agent-mobile.md) | On-device Android voice agent with offline speech pipeline | Kotlin, Vosk ASR, Room, Gradle KSP |
+| [chrome-app-samples](chrome-app-samples.md) | Google Chrome API samples | JavaScript/HTML/CSS, no tooling |
+
+## 🎓 Learning, Collection & Portfolio
+
+| Project | Summary | Stack |
+| --- | --- | --- |
+| [awesome-llm-apps](awesome-llm-apps.md) | Curated AI agent/LLM app examples collection | Python, per-example manifests (LangChain, Streamlit, vector stores, MCP) |
+| [gemini-api-tool-and-function-calling…](gemini-api-tool-and-function-calling-2031422.md) | LinkedIn Learning course: Gemini function calling & tool use | Python examples |
+| [stable-diffusion](stable-diffusion.md) | CompVis Stable Diffusion v1 — original latent-diffusion codebase | Python 3.8, PyTorch 1.11 + CUDA, Lightning, diffusers/CLIP |
+| [overview](overview.md) | Portfolio README indexing hotel and AI projects | — |
+| [rollboxgame](rollboxgame.md) | Beginner Roblox obby tutorial with GitHub version control | Roblox Studio / Lua |
+| [my-new-mario2](my-new-mario2.md) | MARIO-2: browser 2D platformer, runtime-synthesized graphics & music | Vanilla JS, HTML5 Canvas, Web Audio API |
+
+## 📁 Placeholders & Workspaces
+
+| Project | Status |
+| --- | --- |
+| [neptunjg](neptunjg.md) | README-only placeholder (`system2034`) |
+| [hotel-agentic-rag](hotel-agentic-rag.md) | README-only placeholder for agentic RAG |
+| [copilot-worktrees](copilot-worktrees.md) | Workspace folder with local copies/worktrees of sibling repositories |
+
+---
+
+*Collection snapshot: 28 project READMEs + this summary + [`PROJECTS_OVERVIEW.md`](PROJECTS_OVERVIEW.md) + [`ai-chatbot-research.md`](ai-chatbot-research.md).*
